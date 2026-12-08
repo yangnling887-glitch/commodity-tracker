@@ -6,8 +6,8 @@
     "unit": "元/克",
     "has_futures": true,
     "exchange": "SHFE",
-    "latest_price": 809.12,
-    "price_change_pct": 3.17,
+    "latest_price": 814.68,
+    "price_change_pct": 0.69,
     "price_history": [
       {
         "date": "2025-12-08",
@@ -976,6 +976,10 @@
       {
         "date": "2026-12-07",
         "price": 809.12
+      },
+      {
+        "date": "2026-12-08",
+        "price": 814.68
       }
     ],
     "open_interest": [
@@ -1946,6 +1950,10 @@
       {
         "date": "2026-12-07",
         "value": 160566.0
+      },
+      {
+        "date": "2026-12-08",
+        "value": 163568.0
       }
     ],
     "inventory": [
@@ -2208,6 +2216,10 @@
       {
         "date": "2026-12-07",
         "value": 119892.0
+      },
+      {
+        "date": "2026-12-08",
+        "value": 119892.0
       }
     ]
   },
@@ -2218,8 +2230,8 @@
     "unit": "元/千克",
     "has_futures": true,
     "exchange": "SHFE",
-    "latest_price": 10852.0,
-    "price_change_pct": 5.73,
+    "latest_price": 10941.0,
+    "price_change_pct": 0.82,
     "price_history": [
       {
         "date": "2025-12-08",
@@ -3188,6 +3200,10 @@
       {
         "date": "2026-12-07",
         "price": 10852.0
+      },
+      {
+        "date": "2026-12-08",
+        "price": 10941.0
       }
     ],
     "open_interest": [
@@ -4158,6 +4174,10 @@
       {
         "date": "2026-12-07",
         "value": 284771.0
+      },
+      {
+        "date": "2026-12-08",
+        "value": 289804.0
       }
     ],
     "inventory": [
@@ -4420,6 +4440,10 @@
       {
         "date": "2026-12-07",
         "value": 1302362.0
+      },
+      {
+        "date": "2026-12-08",
+        "value": 1318971.0
       }
     ]
   },
@@ -4430,8 +4454,8 @@
     "unit": "元/吨",
     "has_futures": true,
     "exchange": "SHFE",
-    "latest_price": 93580.0,
-    "price_change_pct": 2.23,
+    "latest_price": 94220.0,
+    "price_change_pct": 0.68,
     "price_history": [
       {
         "date": "2025-12-08",
@@ -5400,6 +5424,10 @@
       {
         "date": "2026-12-07",
         "price": 93580.0
+      },
+      {
+        "date": "2026-12-08",
+        "price": 94220.0
       }
     ],
     "open_interest": [
@@ -6370,6 +6398,10 @@
       {
         "date": "2026-12-07",
         "value": 198047.0
+      },
+      {
+        "date": "2026-12-08",
+        "value": 193650.0
       }
     ],
     "inventory": [
@@ -6632,6 +6664,10 @@
       {
         "date": "2026-12-07",
         "value": 2120.0
+      },
+      {
+        "date": "2026-12-08",
+        "value": 1872.0
       }
     ]
   },
@@ -6642,8 +6678,8 @@
     "unit": "元/吨",
     "has_futures": true,
     "exchange": "SHFE",
-    "latest_price": 20075.0,
-    "price_change_pct": -2.24,
+    "latest_price": 19945.0,
+    "price_change_pct": -0.65,
     "price_history": [
       {
         "date": "2025-12-08",
@@ -7612,6 +7648,10 @@
       {
         "date": "2026-12-07",
         "price": 20075.0
+      },
+      {
+        "date": "2026-12-08",
+        "price": 19945.0
       }
     ],
     "open_interest": [
@@ -8582,6 +8622,10 @@
       {
         "date": "2026-12-07",
         "value": 235085.0
+      },
+      {
+        "date": "2026-12-08",
+        "value": 243178.0
       }
     ],
     "inventory": [
@@ -8844,6 +8888,10 @@
       {
         "date": "2026-12-07",
         "value": 26802.0
+      },
+      {
+        "date": "2026-12-08",
+        "value": 26701.0
       }
     ]
   },
@@ -8854,8 +8902,8 @@
     "unit": "元/吨",
     "has_futures": true,
     "exchange": "SHFE",
-    "latest_price": 313010.0,
-    "price_change_pct": 2.64,
+    "latest_price": 324410.0,
+    "price_change_pct": 3.64,
     "price_history": [
       {
         "date": "2025-12-08",
@@ -9824,6 +9872,10 @@
       {
         "date": "2026-12-07",
         "price": 313010.0
+      },
+      {
+        "date": "2026-12-08",
+        "price": 324410.0
       }
     ],
     "open_interest": [
@@ -10794,6 +10846,10 @@
       {
         "date": "2026-12-07",
         "value": 35472.0
+      },
+      {
+        "date": "2026-12-08",
+        "value": 35631.0
       }
     ],
     "inventory": [
@@ -11056,6 +11112,10 @@
       {
         "date": "2026-12-07",
         "value": 1663.0
+      },
+      {
+        "date": "2026-12-08",
+        "value": 1671.0
       }
     ]
   },
@@ -11086,8 +11146,8 @@
     "inventory": []
   },
   "_meta": {
-    "updated_at": "2026-12-07 23:55:16",
-    "updated_at_ts": 1796687716,
+    "updated_at": "2026-12-08 21:59:26",
+    "updated_at_ts": 1796767166,
     "commodity_count": 7,
     "errors": []
   }
