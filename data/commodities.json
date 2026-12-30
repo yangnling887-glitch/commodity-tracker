@@ -6,13 +6,9 @@
     "unit": "元/克",
     "has_futures": true,
     "exchange": "SHFE",
-    "latest_price": 779.14,
-    "price_change_pct": 0.21,
+    "latest_price": 767.62,
+    "price_change_pct": -1.48,
     "price_history": [
-      {
-        "date": "2025-12-29",
-        "price": 1007.18
-      },
       {
         "date": "2025-12-30",
         "price": 984.84
@@ -980,13 +976,13 @@
       {
         "date": "2026-12-29",
         "price": 779.14
+      },
+      {
+        "date": "2026-12-30",
+        "price": 767.62
       }
     ],
     "open_interest": [
-      {
-        "date": "2025-12-29",
-        "value": 166022.0
-      },
       {
         "date": "2025-12-30",
         "value": 144462.0
@@ -1954,6 +1950,10 @@
       {
         "date": "2026-12-29",
         "value": 141355.0
+      },
+      {
+        "date": "2026-12-30",
+        "value": 138979.0
       }
     ],
     "inventory": [
@@ -2220,6 +2220,10 @@
       {
         "date": "2026-12-29",
         "value": 119856.0
+      },
+      {
+        "date": "2026-12-30",
+        "value": 119856.0
       }
     ]
   },
@@ -2230,13 +2234,9 @@
     "unit": "元/千克",
     "has_futures": true,
     "exchange": "SHFE",
-    "latest_price": 10097.0,
-    "price_change_pct": 0.94,
+    "latest_price": 9886.0,
+    "price_change_pct": -2.09,
     "price_history": [
-      {
-        "date": "2025-12-29",
-        "price": 18205.0
-      },
       {
         "date": "2025-12-30",
         "price": 18140.0
@@ -3204,13 +3204,13 @@
       {
         "date": "2026-12-29",
         "price": 10097.0
+      },
+      {
+        "date": "2026-12-30",
+        "price": 9886.0
       }
     ],
     "open_interest": [
-      {
-        "date": "2025-12-29",
-        "value": 225900.0
-      },
       {
         "date": "2025-12-30",
         "value": 195040.0
@@ -4178,6 +4178,10 @@
       {
         "date": "2026-12-29",
         "value": 225735.0
+      },
+      {
+        "date": "2026-12-30",
+        "value": 221390.0
       }
     ],
     "inventory": [
@@ -4444,6 +4448,10 @@
       {
         "date": "2026-12-29",
         "value": 1324119.0
+      },
+      {
+        "date": "2026-12-30",
+        "value": 1323589.0
       }
     ]
   },
@@ -4454,13 +4462,9 @@
     "unit": "元/吨",
     "has_futures": true,
     "exchange": "SHFE",
-    "latest_price": 91720.0,
-    "price_change_pct": -1.46,
+    "latest_price": 91680.0,
+    "price_change_pct": -0.04,
     "price_history": [
-      {
-        "date": "2025-12-29",
-        "price": 98860.0
-      },
       {
         "date": "2025-12-30",
         "price": 98090.0
@@ -5428,13 +5432,13 @@
       {
         "date": "2026-12-29",
         "price": 91720.0
+      },
+      {
+        "date": "2026-12-30",
+        "price": 91680.0
       }
     ],
     "open_interest": [
-      {
-        "date": "2025-12-29",
-        "value": 235503.0
-      },
       {
         "date": "2025-12-30",
         "value": 219723.0
@@ -6402,6 +6406,10 @@
       {
         "date": "2026-12-29",
         "value": 177538.0
+      },
+      {
+        "date": "2026-12-30",
+        "value": 178947.0
       }
     ],
     "inventory": [
@@ -6668,6 +6676,10 @@
       {
         "date": "2026-12-29",
         "value": 6662.0
+      },
+      {
+        "date": "2026-12-30",
+        "value": 5965.0
       }
     ]
   },
@@ -6678,13 +6690,9 @@
     "unit": "元/吨",
     "has_futures": true,
     "exchange": "SHFE",
-    "latest_price": 17870.0,
-    "price_change_pct": -1.13,
+    "latest_price": 17625.0,
+    "price_change_pct": -1.37,
     "price_history": [
-      {
-        "date": "2025-12-29",
-        "price": 22570.0
-      },
       {
         "date": "2025-12-30",
         "price": 22565.0
@@ -7652,13 +7660,13 @@
       {
         "date": "2026-12-29",
         "price": 17870.0
+      },
+      {
+        "date": "2026-12-30",
+        "price": 17625.0
       }
     ],
     "open_interest": [
-      {
-        "date": "2025-12-29",
-        "value": 289226.0
-      },
       {
         "date": "2025-12-30",
         "value": 267435.0
@@ -8626,6 +8634,10 @@
       {
         "date": "2026-12-29",
         "value": 266554.0
+      },
+      {
+        "date": "2026-12-30",
+        "value": 292784.0
       }
     ],
     "inventory": [
@@ -8892,6 +8904,10 @@
       {
         "date": "2026-12-29",
         "value": 24650.0
+      },
+      {
+        "date": "2026-12-30",
+        "value": 24600.0
       }
     ]
   },
@@ -8902,13 +8918,9 @@
     "unit": "元/吨",
     "has_futures": true,
     "exchange": "SHFE",
-    "latest_price": 299980.0,
-    "price_change_pct": -3.24,
+    "latest_price": 291370.0,
+    "price_change_pct": -2.87,
     "price_history": [
-      {
-        "date": "2025-12-29",
-        "price": 334590.0
-      },
       {
         "date": "2025-12-30",
         "price": 326330.0
@@ -9876,13 +9888,13 @@
       {
         "date": "2026-12-29",
         "price": 299980.0
+      },
+      {
+        "date": "2026-12-30",
+        "price": 291370.0
       }
     ],
     "open_interest": [
-      {
-        "date": "2025-12-29",
-        "value": 50161.0
-      },
       {
         "date": "2025-12-30",
         "value": 43769.0
@@ -10850,6 +10862,10 @@
       {
         "date": "2026-12-29",
         "value": 50829.0
+      },
+      {
+        "date": "2026-12-30",
+        "value": 54288.0
       }
     ],
     "inventory": [
@@ -11116,6 +11132,10 @@
       {
         "date": "2026-12-29",
         "value": 849.0
+      },
+      {
+        "date": "2026-12-30",
+        "value": 777.0
       }
     ]
   },
@@ -11146,8 +11166,8 @@
     "inventory": []
   },
   "_meta": {
-    "updated_at": "2026-12-29 18:10:22",
-    "updated_at_ts": 1798567822,
+    "updated_at": "2026-12-30 22:19:46",
+    "updated_at_ts": 1798669186,
     "commodity_count": 7,
     "errors": []
   }
